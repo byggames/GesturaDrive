@@ -40,7 +40,7 @@ Con la mano frente a la cámara, puedes realizar las siguientes acciones:
 - `Retroceder`: Indice, Corazón, Anular y Meñique
 
 # ❓¿Cómo instalar?
-Descargue el archivo en [Lanzamientos]()
+Descargue el archivo en [Lanzamientos](https://github.com/byggames/GesturaDrive/releases/tag/Stable)
 
 # 📖 Instalación
 Descomprima el archivo. Aparecerá una nueva carpeta la cual estará formada por otras dos carpetas:

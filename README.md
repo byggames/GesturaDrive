@@ -9,8 +9,8 @@ Gestura Drive es un dispositivo que usa la IA para interpretar los gestos de la 
 - [Advertencia](#Advertencia)
 - [Material Usado](#Material_Usado)
 - [¿Cómo funciona?](#¿Cómo_funciona?)
-- [¿Cómo instalar?](#¿Cómo_descargar?)
-- [Instalación](#Guía_del_Código)
+- [¿Cómo descargar?](#¿Cómo_descargar?)
+- [Guía de Uso](#Guía_de_Uso)
 
 # 🚧 Advertencia 🚧
 Las funciones son muy limitadas, añade en el código de arduino/main.ino y en controller.py las funciones personalizadas que quieras añadir.
@@ -42,7 +42,7 @@ Con la mano frente a la cámara, puedes realizar las siguientes acciones:
 # ❓¿Cómo descargar?
 Descargue el archivo en [Lanzamientos](https://github.com/byggames/GesturaDrive/releases/tag/Stable)
 
-# 📖 Guía del Código
+# 📖 Guía de Uso
 Descomprima el archivo. Aparecerá una nueva carpeta la cual estará formada por otras dos carpetas:
 1. codigo
 2. arduino

@@ -39,10 +39,10 @@ Con la mano frente a la cámara, puedes realizar las siguientes acciones:
 - `Izquierda`: Indice, Corazón y Anular
 - `Retroceder`: Indice, Corazón, Anular y Meñique
 
-# ❓¿Cómo instalar?
+# ❓¿Cómo descargar?
 Descargue el archivo en [Lanzamientos](https://github.com/byggames/GesturaDrive/releases/tag/Stable)
 
-# 📖 Instalación
+# 📖 Guía del Código
 Descomprima el archivo. Aparecerá una nueva carpeta la cual estará formada por otras dos carpetas:
 1. codigo
 2. arduino

@@ -9,8 +9,8 @@ Gestura Drive es un dispositivo que usa la IA para interpretar los gestos de la 
 - [Advertencia](#Advertencia)
 - [Material Usado](#Material_Usado)
 - [¿Cómo funciona?](#¿Cómo_funciona?)
-- [¿Cómo instalar?](#¿Cómo_instalar?)
-- [Instalación](#Instalación)
+- [¿Cómo instalar?](#¿Cómo_descargar?)
+- [Instalación](#Guía_del_Código)
 
 # 🚧 Advertencia 🚧
 Las funciones son muy limitadas, añade en el código de arduino/main.ino y en controller.py las funciones personalizadas que quieras añadir.

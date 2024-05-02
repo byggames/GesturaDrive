@@ -25,9 +25,13 @@ Las funciones son muy limitadas, añade en el código de arduino/main.ino y en c
 - Pilas AA
 
 ## Software
-- Visual Studio Code (con las extensiones de Python instaladas) -- :heavy_check_mark: Testeado. (Se pueden usar otros editores de código, pero solo he probado en este.)
+- Editor de Código (VSC, PyCharm...)
 - Arduino IDE
-- Python 3.9.6 (no se ha probado en otras versiones)
+- Python 3.9.6 (Recomendamos el uso de esta versión)
+- Las siguientes librerías deben de estar instaladas:
+  - OpenCV
+  - Serial
+  - Posiblemente uno más que tenga que añadir pero que no sepa cual es ahora mismo
 # :hammer: ¿Cómo funciona?
 El vehículo funciona con la placa arduino conectada directamente al ordenador mediante bluetooth. Este usa la webcam del ordenador para recibir la información e interpretarla a través de Python.
 

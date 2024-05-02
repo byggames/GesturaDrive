@@ -25,10 +25,6 @@ def led(fingerUp):
             board.write(b'5')
 
 
-
-#Coded by ByGames 
             
 #Cualquier duda o problema con el código original, comentelo en el github -> https://github.com/byggames/GesturaDrive
-
-#¡Considere apoyar al proyecto publicando su código mediante un fork al original!, mi finalidad es ver cómo de lejos llega este proyecto
-# y sobre todo ver vuestras maravillosas ideas. :D
+#Coded by ByGames 

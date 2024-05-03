@@ -47,7 +47,7 @@ void loop() {
         
 
       case '4': //atrás
-        servoder.write(180);  //alante son 180
+        servoder.write(180);  
         servoizq.write(0);  
         digitalWrite(ledr, LOW);
         break;

@@ -31,7 +31,7 @@ Las funciones son muy limitadas, añade en el código de arduino/main.ino y en c
 - Las siguientes librerías deben de estar instaladas:
   - OpenCV
   - Serial
-  - Posiblemente uno más que tenga que añadir pero que no sepa cual es ahora mismo
+  - Mediapipe
 # :hammer: ¿Cómo funciona?
 El vehículo funciona con la placa arduino conectada directamente al ordenador mediante bluetooth. Este usa la webcam del ordenador para recibir la información e interpretarla a través de Python.
 

@@ -28,7 +28,7 @@ Las funciones son muy limitadas, añade en el código de arduino/main.ino y en c
 - Editor de Código (VSC, PyCharm...)
 - Arduino IDE
 - Python 3.9.6 (Recomendamos el uso de esta versión)
-- Las siguientes librerías deben de estar instaladas:
+- Las siguientes librerías de Python deben de estar instaladas:
   - OpenCV
   - Serial
   - Mediapipe
